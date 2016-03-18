@@ -4,13 +4,13 @@ In limited circumstances, Move37 shall also conduct due diligence on projects on
 
 Specific questions we think about are:
 
-1. What is the nature of moats and network effects in the distributed crypto-economy?
+**1. What is the nature of moats and network effects in the distributed crypto-economy?**
 
     Distributed applications built on crypto-economic blockchains make business logic, logs, and data structures of the application public. This makes conventional software network effects hard to build. For example, a "distributed Facebook" would make the graph of friendships and likes public. Therefore the creator of the service would hold no special advantage over a competitor copying the same design.
 
     New models for reasoning about moats and network effects are necessitated. Our thesis is that distributed applications will spawn new models of building such moats.
 
-2. How do blockchains and VR affect how user attention is focused and channelized?
+**2. How do blockchains and VR affect how user attention is focused and channelized?**
 
     The Web made us build the first large marketplace for human attention. It is a multi-sided market where the commodities of attention, application logic & advertising is traded between users, platform builders & advertisers respectively.
 
@@ -18,7 +18,7 @@ Specific questions we think about are:
 
     What are the characteristics of successful attention marketplaces in this paradigm?
 
-3. What are the consequences of communal but private data structures
+**3. What are the consequences of communal but private data structures?**
 
     zkSNARK technology and multi-party computation enables engineers to create an entirely new kind of informational object. Thee informational objects are data-structures that no individual party can decrypt but enable the community to verify that certain constraints are satisfied in the full informational object.
 
