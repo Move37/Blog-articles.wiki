@@ -4,11 +4,11 @@ In limited circumstances, Move37 shall also conduct due diligence on projects on
 
 Specific questions that excite us are:
 
-* What is the nature of moats and network effects in the distributed crypto-economy?
+> What is the nature of moats and network effects in the distributed crypto-economy?
 
-Distributed applications built on crypto-economic blockchains make business logic, logs, and data structures of the application public. This makes conventional software network effects hard to build. For example, a "distributed Facebook" would make the graph of friendships and likes public. Therefore the creator of the service would hold no special advantage over a competitor copying the same design.
+> Distributed applications built on crypto-economic blockchains make business logic, logs, and data structures of the application public. This makes conventional software network effects hard to build. For example, a "distributed Facebook" would make the graph of friendships and likes public. Therefore the creator of the service would hold no special advantage over a competitor copying the same design.
 
-New models for reasoning about moats and network effects are necessitated. Our thesis is that distributed applications will spawn new models of building such moats.
+> New models for reasoning about moats and network effects are necessitated. Our thesis is that distributed applications will spawn new models of building such moats.
 
 * How do blockchains and VR affect how user attention is focused and channelized?
 
