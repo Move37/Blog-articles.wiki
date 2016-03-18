@@ -12,16 +12,16 @@ Specific questions we think about are:
 
 + **How do blockchains and VR affect how user attention is focused and channelized?**
 
-    The Web made us build the first large marketplace for human attention. It is a multi-sided market where the commodities of attention, application logic & advertising is traded between users, platform builders & advertisers respectively.
+    The Web made us build the first large marketplace for human attention. It is a [multi-sided market](https://www.youtube.com/watch?v=AA5cYen_FgA) where the commodities of attention, application logic & advertising is traded between users, platform builders & advertisers respectively.
 
-    Virtual reality enables engineers to focus and concentrate user attention even more acutely. Blockchain technology enables new architectures for the attention marketplace. 
+    Virtual reality enables engineers to focus and [concentrate user attention](http://www.maciejolpinski.com/blog/the-killer-app-of-virtual-reality-is-already-here-but-no-one-pays-attention-yet/) even more acutely. Blockchain technology enables new architectures for the attention marketplace. 
 
     What are the characteristics of successful attention marketplaces in this paradigm?
 
 + **What are the consequences of communal but private data structures?**
 
-    zkSNARK technology and multi-party computation enables engineers to create an entirely new kind of informational object. Thee informational objects are data-structures that no individual party can decrypt but enable the community to verify that certain constraints are satisfied in the full informational object.
+    [zkSNARK technology](https://www.youtube.com/watch?v=1GTRfZ0m7M8) and multi-party computation enables engineers to create an entirely new kind of informational object. These informational objects are data-structures that no individual party can decrypt but enable the community to verify that certain constraints are satisfied in the full informational object.
 
-    Zcash is the first example - it is a financial ledger which no party can fully decrypt. Yet, anyone with a Zcash node can verify that the accounting on this encrypted ledger, unseen by anyone in full, is correct.
+    [Zcash](https://z.cash/) is the first example - it is a decentralised financial ledger which no party can fully decrypt. Yet, anyone with a Zcash node can verify that the accounting on this encrypted ledger, unseen by anyone in full, is correct.
 
     What are other application categories enabled by this new capability?
