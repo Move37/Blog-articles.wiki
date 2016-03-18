@@ -4,7 +4,7 @@ In limited circumstances, Move37 shall also conduct due diligence on projects on
 
 The group communicates on WhatsApp and conducts monthly meets in VR to discuss investment theses.
 
-Specific questions we think about are:
+The kind of questions driving our investment theses are:
 
 + **What is the nature of moats and network effects in the distributed crypto-economy?**
 
