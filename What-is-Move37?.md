@@ -2,6 +2,8 @@
 
 In limited circumstances, Move37 shall also conduct due diligence on projects on behalf of other investors.
 
+The group communicates on WhatsApp and conducts monthly meets in VR to discuss investment theses.
+
 Specific questions we think about are:
 
 + **What is the nature of moats and network effects in the distributed crypto-economy?**
